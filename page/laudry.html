@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- tailwind css  -->
+    <link rel="stylesheet" href="../dist/output.css">
+    <!-- aos  -->
+    <link rel="stylesheet" href="../node_modules/aos/dist/aos.css">
+</head>
+
+<body>
+
+
+    <!-- nav top  -->
+    <div class="flex flex-col items-center">
+        <div class="max-w-[1920px] w-auto fixed w-full bg-[rgb(27,178,177)] z-50">
+            <div
+                class="container text-white mx-auto text-[0.8rem] font-semibold py-1.5 flex max-md:text-[0.7rem] max-md:justify-center max-md:items-center md:justify-end ">
+                <p class="max-md:mr-[8px] md:mr-[12px]">+62 839-5046-889</p>
+                <p>hendi@gmail.com</p>
+            </div>
+        </div>
+    </div>
+    <div class="h-[31px] max-md:h-[28.8px] w-full"></div>
+
+
+    <!-- nav bar  -->
+    <div class=" flex flex-row justify-center">
+        <ul class="container flex flex-row justify-between items-center mx-[20px] py-[10px] fixed bg-white z-50">
+            <li><img src="../foto/mBVjqOKkzoCZ5jl6HOGwLIYqG0o.avif" alt="no img" class="h-[35px] max-md:ml-[12px]"></li>
+            <li class="flex gap-8 text-[1rem] font-semibold text-gray-500 max-md:hidden md:flex">
+                <p><a href="#" class="text-[rgb(27,178,177)] cursor-pointer">Home</a></p>
+                <p><a href="#" class="hover:text-[rgb(27,158,177)] cursor-pointer">Location</a></p>
+                <p><a href="#" class="hover:text-[rgb(27,158,177)] cursor-pointer">Services</a></p>
+                <p><a href="#" class="hover:text-[rgb(27,158,177)] cursor-pointer">About Us</a></p>
+            </li>
+            <li>
+                <div class="max-md:hidden md:flex">
+                    <button
+                        class="bg-[rgb(27,178,177)] hover:bg-[rgb(27,158,177)] text-white px-4 py-2.5 my-auto rounded-md cursor-pointer text-[16px] font-semibold">
+                        Contact Us
+                    </button>
+                </div>
+            </li>
+            <li class="max-md:flex md:hidden">
+                <button id="btnmenu" class="flex flex-col text-2xl  cursor-pointer mr-[12px]">
+                    <!-- <img src="../assets/icons/hamburger.png" alt="no img" class="h-[35px]"> -->
+                    <span class="py-[1px] px-[13px] bg-black m-[2.5px]"></span>
+                    <span class="py-[1px] px-[13px] bg-black m-[2.5px]"></span>
+                    <span class="py-[1px] px-[13px] bg-black m-[2.5px]"></span>
+                </button>
+            </li>
+        </ul>
+    </div>
+    <div class="h-[70px] max-sm:h-[200px] w-full"></div>
+
+
+    <!-- content 1 -->
+    <div class="container h-full w-[90%] mx-auto my-10 flex items-center max-md:flex-col">
+        <div class="w-[55%] h-[400px] flex flex-col justify-center p-5 max-md:w-full" data-aos="fade-up"
+            data-aos-duration="800">
+            <p class="font-semibold text-[1.1rem] text-gray-500">Modern Machines, Faster Wash</p>
+            <span class="">
+                <h1
+                    class="text-5xl my-6 font-bold flex flex-col leading-14 font-goutes tracking-[-2px] [word-spacing:3px]">
+                    FAST, EASY & RELIABLE
+                    <span class="text-[rgb(27,178,177)]">LAUNDRY!</span>
+                </h1>
+            </span>
+            <p class="text-[1rem] font-semibold text-gray-600">
+                Enjoy a hassle-free laundry experience with modern machines,
+                free Wi-Fi, a cozy lounge, and easy payment options.
+                Fresh, clean clothes—made simple!
+            </p>
+            <div class="">
+                <button
+                    class="flex items-center bg-[rgb(27,178,177)] hover:bg-[rgb(27,158,177)] text-white px-4 py-2.5 mt-4 rounded-md  cursor-pointer text-[1rem] font-semibold max-md:ml-0">
+                    <img src="/assets/icons/btn_icon.avif" alt="no image" class="w-[25px] mr-2">Schedule A Pickup
+                </button>
+            </div>
+            <div class="flex flex-row mt-5">
+                <ul>
+                    <li class="flex flex-row">
+                        <img src="../foto/image.png" alt="no img" class="w-[3rem] rounded-full mr-[-20px]">
+                        <img src="../foto/image.png" alt="no img" class="w-[3rem] rounded-full mr-[-20px]">
+                        <img src="../foto/image.png" alt="no img" class="w-[3rem] rounded-full mr-[-20px]">
+                        <img src="../foto/image.png" alt="no img" class="w-[3rem] rounded-full mr-[-20px]">
+                    </li>
+                </ul>
+                <div class="flex flex-col ml-10">
+                    <h3 class="font-semibold text-[1.1rem]">4.9+⭐ Rating</h3>
+                    <h4 class="max-md:mb-[8rem]">1200+ Reviews</h4>
+                </div>
+            </div>
+        </div>
+        <div class="w-[45%] overflow-hidden max-md:w-full max-sm:mt-[70px]">
+            <div class="w-full h-[620px] overflow-hidden">
+                <video class="rounded-[20px]" src="../video/gif.mp4" loop preload="auto" muted playsinline autoplay
+                    style="width:100%;height:100%;object-fit:cover;object-position:50% 50%">
+                </video>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- content 2 -->
+    <div class="container h-full w-[90%] mx-auto my-10 flex items-center max-xl:flex-col lg:mt-[100px]">
+        <div
+            class="flex max-lg:flex-col max-lg:w-full justify-between bg-gray-100 rounded-4xl pb-10 border-gray-300 border-[0.1px] w-full">
+            <div class="w-[60%] flex flex-col py-10 pl-10 gap-y-1 max-lg:m-auto max-lg:w-full max-lg:p-5"
+                data-aos="fade-right" data-aos-duration="800">
+                <h3 class="font-semibold text-[1.1rem] text-gray-700 ">Affordable cleaning solutions</h3>
+                <h2
+                    class="text-[2.5rem] mb-6 font-bold flex flex-col font-goutes leading-12 tracking-[-2px] [word-spacing:3px]">
+                    FIND A LAUNDRY NEAR YOU
+                </h2>
+                <p class="text-[1rem] font-semibold text-gray-600">We make doing laundry easy with modern machines, a
+                    comfortable space, and multiple locations. Whether you're washing a few items or a big load, we’ve
+                    got everything you need for a quick and hassle-free laundry experience.</p>
+                <div class="max-lg:hidden">
+                    <button
+                        class="flex items-center bg-[rgb(27,178,177)] hover:bg-[rgb(27,158,177)] text-white px-4 py-2.5 mt-4 m-4 rounded-md  cursor-pointer text-[1rem] font-semibold max-lg:m-0">
+                        <img src="/assets/icons/location.png" alt="no image" class="w-[25px] mr-2">Find You Nerest
+                    </button>
+                </div>
+                <button
+                    class="flex items-center max-lg:flex lg:hidden max-lg:justify-center bg-[rgb(27,178,177)] hover:bg-[rgb(27,158,177)] text-white px-4 py-2.5 mt-15 m-4 rounded-md  cursor-pointer text-[1rem] font-semibold max-lg:m-0">
+                    <img src="/assets/icons/location.png" alt="no image" class="w-[25px] mr-2">Find You Nerest
+                </button>
+
+            </div>
+            <div class="w-[40%] flex justify-center align-center max-md:m-auto max-md:w-full">
+                <img src="/foto/content2.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- content 3 -->
+    <div class="container w-[90%] mx-auto my-10 lg:mt-[50px]">
+        <div class="grid grid-cols-1 lg:grid-cols-1 lg:grid-cols-3 lg:grid-rows-2 gap-4">
+
+            <!-- A -->
+            <div class="lg:row-span-2 rounded-4xl flex flex-col">
+                <div class="flex flex-col">
+                    <button
+                        class="bg-gray-100 rounded-4xl border-gray-300 px-3 py-1 border text-[1.2rem] font-semibold text-gray-700 w-fit">
+                        How it works
+                    </button>
+
+                    <h2
+                        class="md:text-[2.5rem] max-md:text-[1rem] mb-6 mt-1.5 font-bold flex flex-col font-goutes leading-12 tracking-tight [word-spacing:3px]">
+                        FIND A LAUNDRY NEAR YOU
+                    </h2>
+
+                    <p class="text-[1rem] font-semibold text-gray-600">
+                        We make doing laundry easy with modern machines,
+                        a comfortable space, and multiple locations.
+                        Whether you're washing a few items or a big load,
+                        we’ve got everything you need for a quick and hassle-free laundry experience.
+                    </p>
+
+                    <div>
+                        <button
+                            class="flex items-center bg-[rgb(27,178,177)] hover:bg-[rgb(27,158,177)] text-white px-4 py-2.5 rounded-md cursor-pointer text-[1rem] font-semibold mt-5">
+                            <img src="/assets/icons/location.png" alt="no image" class="w-[25px] mr-2">
+                            Find Your Nearest Location
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- B -->
+            <div class="bg-gray-100 rounded-4xl p-5 border border-gray-300 flex justify-center items-center">
+                2
+            </div>
+
+            <!-- C -->
+            <div class="bg-gray-100 rounded-4xl p-5 border border-gray-300 flex justify-center items-center">
+                3
+            </div>
+
+            <!-- D -->
+            <div class="bg-gray-100 rounded-4xl p-5 border border-gray-300 flex justify-center items-center">
+                4
+            </div>
+
+            <!-- E -->
+            <div class="bg-gray-100 rounded-4xl p-5 border border-gray-300 flex justify-center items-center">
+                5
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../node_modules/aos/dist/aos.js"></script>
+    <script>AOS.init({ once: true });</script>
+    <!-- <script>
+        window.onload = function () {
+            window.scrollTo(0, 0);
+        }
+    </script> -->
+</body>
+
+</html>

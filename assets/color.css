@@ -1,0 +1,23 @@
+.bg-primary-black{
+    background-color:rgb(0, 0, 0)
+}
+
+.text-primary-black{
+    color:rgb(31, 146, 146)
+}
+
+.border-primary-black{
+    border-color:rgb(31, 146, 146);
+}
+
+.bg-primary{
+    background-color:rgb(27,178,177);
+}
+
+.text-primary{
+    color:rgb(27,178,177);
+}
+
+.border-primary{
+    border-color:rgb(27,178,177);
+}
